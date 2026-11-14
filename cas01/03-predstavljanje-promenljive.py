@@ -10,7 +10,7 @@ Ali, dobra je ideja da promenljive nazivamo tako da znamo na šta pokazuje.
 '''
 pozdrav = 'Cao svima'
 ime = 'Ja sam Jovan Rajšić'
-zanimanje:str = 'Asistent sam na MATF-u'
+zanimanje = 'Asistent sam na MATF-u'
 
 print(pozdrav)
 print(ime)

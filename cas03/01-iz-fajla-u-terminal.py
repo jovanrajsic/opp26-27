@@ -14,7 +14,9 @@ Funkcija open otvara fajl čija je putanja zadata prvim argumentom u režimu zad
 Režimi otvaranja mogu biti:
 'r' - režim čitanja fajla
 'w' - režim pisanja u fajl, ako fajl već postoji, piše se preko njegovog sadržaja
+odnosno kursor se nakon otvaranja fajla pomera na njegov početak
 'a' - režim nadovezivanja (append) na fajl, ako fajl već postoji, ne piše se preko njegovog sadržaja, već pisanje nastavlja od kraja fajla
+odnosno kursor se nakon otvaranja fajla pomera na njegov kraj.
 Funkcija open vraća objekat tipa File.
 Oprez: print(f) u ovom slučaju neće vratiti sadržaj fajla. Za to su potrebne posebne funkcije za čitanje fajla.
 '''
